@@ -1,0 +1,95 @@
+.manage-container {
+  /* max-width is now handled by contentContainerStyles in JSX */
+  /* margin: 0 auto; - Keep for centering if contentContainerStyles doesn't fully cover this */
+  /* padding: 40px 20px; - Now handled by contentContainerStyles padding */
+  font-family: 'Segoe UI', sans-serif;
+  box-sizing: border-box; /* Ensure padding and border are included in the element's total width and height */
+  position: relative; /* Needed for z-index context */
+  z-index: 5; /* Ensure this is above all background layers */
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #333; /* Ensure consistent text color */
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap; /* Allow inputs/button to wrap on smaller screens */
+}
+
+.input-group input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 200px;
+  flex-grow: 1; /* Allow inputs to grow */
+  max-width: 250px; /* Prevent inputs from becoming too wide */
+}
+
+.input-group button {
+  /* background-color and hover are now handled by inline styles in JSX */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s; /* Keep transition for smooth effect */
+}
+
+/* Remove .input-group button:hover - now inline */
+
+.theatre-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.theatre-item {
+  /* background, padding, margin, border-radius, display, justify-content, align-items,
+     transition, and box-shadow are now handled by inline styles in JSX */
+  /* Keep flex properties for layout */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0; /* Keep margin here for spacing between items */
+}
+
+/* Remove .theatre-item:hover - now inline */
+
+.theatre-info {
+  flex: 1;
+  padding-right: 10px;
+}
+
+.theatre-info strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.theatre-info p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #555; /* Slightly darker grey for better readability */
+}
+
+.delete-btn {
+  /* background-color and hover are now handled by inline styles in JSX */
+  color: white;
+  border: none;
+  padding: 10px 0;
+  width: 100px; /* Fixed width */
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s; /* Keep transition for smooth effect */
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Remove .delete-btn:hover - now inline */
